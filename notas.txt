@@ -1,2 +1,4 @@
 Linha 1 - Tarefa 3
+# Conflito corrigido manualmente
 Linha 2 - Branch Teste1
+Linha 3 - Branch Teste2
